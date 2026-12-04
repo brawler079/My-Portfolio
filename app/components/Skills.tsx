@@ -15,7 +15,7 @@ const Skills = () => {
   return (
     <section
       id="skills"
-      className="flex flex-col justify-start items-start px-8 py-36 mx-6 sm:mx-8 md:mx-14 sm:px-12 lg:px-16"
+      className="flex flex-col justify-start items-start px-6 sm:px-10 lg:px-16 py-24 sm:py-28 lg:py-32"
     >
       <div className="max-w-3xl text-left">
         <motion.h1
@@ -29,7 +29,7 @@ const Skills = () => {
         </motion.h1>
       </div>
 
-      <div className="w-full flex flex-col space-y-16">
+      <div className="w-full flex flex-col gap-12 sm:gap-16">
         {sections.map((section, index) => (
           <motion.div
             key={index}
@@ -39,7 +39,7 @@ const Skills = () => {
             transition={{ duration: 0.5, delay: index * 0.2, ease: "easeOut" }}
             viewport={{ once: false }}
           >
-            <h2 className="text-2xl font-semibold text-slate-400 mb-4">
+            <h2 className="text-xl sm:text-2xl font-semibold text-slate-300 mb-3">
               {section.title}
             </h2>
 

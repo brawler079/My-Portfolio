@@ -4,7 +4,7 @@ const About = () => {
   return (
     <section
       id="about-me"
-      className="py-32 px-8 mx-6 sm:mx-8 md:mx-14 sm:px-12 lg:px-16"
+      className="py-24 sm:py-28 lg:py-32 px-6 sm:px-10 lg:px-16"
     >
       <motion.div
         initial={{ opacity: 0, x: -100, scale: 0.9 }}
@@ -14,7 +14,7 @@ const About = () => {
         className="max-w-3xl text-left"
       >
         <motion.h1
-          className="text-4xl text-green-500 font-bold text-start mb-6"
+          className="text-3xl sm:text-4xl text-green-500 font-bold text-start mb-6"
           initial={{ opacity: 0, y: -20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
@@ -24,7 +24,7 @@ const About = () => {
         </motion.h1>
 
         <motion.p
-          className="text-lg text-slate-400 mb-4 font-semibold leading-relaxed text-justify"
+          className="text-base sm:text-lg text-slate-400 mb-4 font-medium leading-7 sm:leading-8"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
@@ -34,7 +34,7 @@ const About = () => {
         </motion.p>
 
         <motion.p
-          className="text-lg text-slate-400 font-semibold leading-relaxed text-justify"
+          className="text-base sm:text-lg text-slate-400 font-medium leading-7 sm:leading-8"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}

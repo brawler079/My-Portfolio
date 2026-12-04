@@ -9,7 +9,7 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="flex flex-col justify-start items-start px-8 mx-6 sm:mx-8 md:mx-14 sm:px-12 lg:px-16"
+      className="flex flex-col justify-start items-start px-6 sm:px-10 lg:px-16 py-24 sm:py-28 lg:py-32"
       
     >
       <header
@@ -23,7 +23,7 @@ const Projects = () => {
         className="text-green-500 text-3xl font-bold">Things I&apos;ve Worked On</motion.h1>
       </header>
 
-      <div className="flex flex-col gap-16 mt-8">
+      <div className="flex flex-col gap-12 sm:gap-16 mt-8 w-full">
         {projects.map((item, index) => (
           <motion.div
             key={index}
@@ -52,7 +52,7 @@ const Projects = () => {
 
             {/* Text Content */}
             <motion.div
-              className="w-full md:w-[50%] p-6 rounded-lg shadow-lg md:p-8"
+              className="w-full md:w-[50%] p-5 sm:p-6 rounded-lg shadow-lg md:p-8"
               initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, ease: "easeOut", delay: index * 0.2 }}
@@ -76,8 +76,8 @@ const Projects = () => {
                 </a>
               </div>
 
-              <p className="text-slate-400 text-sm mt-3 text-justify">● {item.PA}</p>
-              <p className="text-slate-400 text-sm mt-1 text-justify">● {item.PB}</p>
+              <p className="text-slate-400 text-sm mt-3 leading-relaxed">● {item.PA}</p>
+              <p className="text-slate-400 text-sm mt-2 leading-relaxed">● {item.PB}</p>
 
               <div className="mt-4 flex flex-wrap gap-2">
                 {item.TS.map((tech, i) => (

@@ -63,7 +63,7 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="min-h-screen flex flex-col items-center justify-center px-6 py-24 sm:px-12 lg:px-16"
+      className="min-h-[70svh] flex flex-col items-center justify-center px-6 py-24 sm:px-10 lg:px-16"
     >
       {/* Header */}
       <div className="text-center mb-12">

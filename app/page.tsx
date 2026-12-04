@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import About from "./components/About";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import Experience from "./components/Experience";
 import Projects from "./components/Projects";
 import Skills from "./components/Skills";
 import Sidebar from "./components/Sidebar";
@@ -14,7 +15,7 @@ const Home = () => {
       <motion.section
         key="home"
         id="Home"
-        className="h-screen flex items-center px-8 mx-6 sm:mx-8 md:mx-14 sm:px-12 lg:px-16 w-full overflow-hidden"
+        className="min-h-[100svh] w-full flex items-center px-6 py-28 sm:px-10 lg:px-16"
         initial={{ opacity: 0, y: 50 }}
         animate={{ opacity: 1, y: 0 }}
         exit={{ opacity: 0, y: -50 }}
@@ -59,7 +60,7 @@ const Home = () => {
           </motion.h3>
 
           <motion.p
-            className="text-slate-400 mb-12 max-w-lg md:max-w-2xl md:text-lg xl:text-xl font-normal leading-relaxed text-justify"
+            className="text-slate-400 mb-10 max-w-lg md:max-w-2xl text-base md:text-lg xl:text-xl font-normal leading-relaxed"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.5 }}
@@ -107,6 +108,7 @@ const Home = () => {
         <Sidebar />
         <About />
         <Skills />
+        <Experience />
         <Projects />
         <Contact />
         <Footer />

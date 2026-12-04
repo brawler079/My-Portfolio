@@ -26,18 +26,18 @@ const Navbar = () => {
 
   return (
     <div className="fixed top-0 left-0 w-full z-50 bg-transparent h-auto">
-      <div className="flex items-center justify-between 
-        mx-10 md:mx-28 lg:mx-52 xl:mx-64 my-6 p-4 md:py-4 md:px-6 bg-white/10 backdrop-blur-lg border border-transparent
-        shadow-2xl shadow-indigo-500/20 rounded-3xl">
+      <div className="mx-auto my-4 flex w-[calc(100%-2rem)] max-w-4xl items-center justify-between p-3 sm:p-4 md:px-6
+        bg-white/10 backdrop-blur-lg border border-white/5 shadow-2xl shadow-indigo-500/10 rounded-2xl">
 
         <div className="rounded-full font-semibold text-white/80 hover:text-indigo-300 bg-[#010713]/60 px-2 cursor-pointer">A</div>
 
         {/* Desktop Menu */}
-        <nav className="hidden md:flex space-x-10">
+        <nav className="hidden md:flex items-center gap-5 lg:gap-8">
           {[
             { href: "#Home", label: "Home" },
             { href: "#about-me", label: "About" },
             { href: "#skills", label: "Skills" },
+            { href: "#experience", label: "Experience" },
             { href: "#projects", label: "Projects" },
             { href: "#contact", label: "Contact" }
           ].map((item) => (
@@ -74,6 +74,7 @@ const Navbar = () => {
             { href: "#Home", label: "Home" },
             { href: "#about-me", label: "About" },
             { href: "#skills", label: "Skills" },
+            { href: "#experience", label: "Experience" },
             { href: "#projects", label: "Projects" },
             { href: "#contact", label: "Contact" }
           ].map((item) => (

@@ -30,9 +30,11 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased animated-grid 
-        relative bg-[#010713] bg-gradient-to-br from-[#010713] to-[#070716]`}>
+        relative min-h-screen bg-[#010713] bg-gradient-to-br from-[#010713] to-[#070716]`}>
         <Navbar />
-        <main className="relative z-10 md:mx-28">{children}</main>
+        <main className="relative z-10 mx-auto w-full max-w-[1120px]">
+          {children}
+        </main>
       </body>
     </html>
   );

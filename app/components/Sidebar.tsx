@@ -12,11 +12,11 @@ const Sidebar = () => {
         initial={{ opacity: 0, x: 50 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.8, ease: "easeInOut" }}
-        className="hidden md:flex flex-col fixed top-[80%] right-20 transform -translate-y-1/2 items-center group"
+        className="hidden md:flex fixed right-2 lg:right-13 top-9/12 z-20 -translate-y-1/2 flex-col items-center pointer-events-auto"
       >
         <motion.a
           href="mailto:anandabhilakshay@gmail.com"
-          className="text-slate-300 font-mono p-4 hover:text-green-400 transition-all duration-300"
+          className="text-slate-300 font-mono p-2 lg:p-4 text-xs lg:text-sm hover:text-green-400 transition-all duration-300"
           style={{ writingMode: "vertical-lr" }}
           whileHover={{ scale: 1.1, x: -5 }}
         >
@@ -35,7 +35,7 @@ const Sidebar = () => {
         initial={{ opacity: 0, x: -50 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.8, ease: "easeInOut" }}
-        className="hidden md:flex flex-col fixed bottom-[80%] left-20 transform translate-y-1/2 items-center group"
+        className="hidden md:flex fixed left-2 lg:left-13 top-1/3 z-20 -translate-y-1/2 flex-col items-center pointer-events-auto"
       >
         <motion.div
           className="w-[1px] h-[315px] bg-green-400 mt-1"
@@ -48,7 +48,9 @@ const Sidebar = () => {
             key={index}
             href={item.link}
             target="_blank"
-            className="py-7 hover:fill-green-400"
+            rel="noopener noreferrer"
+            aria-label={item.name}
+            className="py-4 lg:py-7 hover:fill-green-400"
             whileHover={{ scale: 1.1, x: 5 }}
             transition={{ type: "spring", stiffness: 200 }}
           >

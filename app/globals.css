@@ -1,5 +1,25 @@
 @import "tailwindcss";
 
-bode {
-    overflow-x: hidden;
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  overflow-x: hidden;
+  margin: 0;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(74, 222, 128, 0.22);
+  color: #e2e8f0;
 }

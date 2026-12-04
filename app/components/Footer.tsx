@@ -9,7 +9,7 @@ const Footer = () => {
   return (
     <section
       id="contact"
-      className="flex flex-col justify-start items-center px-8 mx-6 pb-10 sm:mx-8 md:mx-14 sm:px-12 lg:px-16"
+      className="flex flex-col justify-start items-center px-6 pb-10 sm:px-10 lg:px-16"
     >
      <motion.div
   className="flex md:hidden flex-col items-center"
